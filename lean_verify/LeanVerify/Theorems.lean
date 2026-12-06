@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms terra_gate_reentrancy_blocked
+#print axioms terra_gate_underpaid_rejected
+#print axioms terra_gate_zero_owner_rejected
+#print axioms terra_gate_mint_preserves_cap
+#print axioms terra_gate_mint_conserves_supply_diff
+end LeanVerify
